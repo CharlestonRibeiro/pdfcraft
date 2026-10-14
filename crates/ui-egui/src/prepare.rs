@@ -11,6 +11,7 @@ use pdfcraft_engine::{BorderStyle, Edit, FieldFont, FieldLook, FieldProps, FormF
 use pdfcraft_render::DocInfo;
 
 use crate::canvas::{DocView, PageXform};
+use crate::comments;
 use crate::theme;
 use crate::widgets;
 
@@ -124,7 +125,8 @@ enum Grab {
     Select(Pos2),
     Move,
     /// Resizing by a corner: (moves left edge, moves top edge) in screen terms.
-    Corner(bool, bool),
+    /// When `alt` is true, the resize is anchored at the rectangle's center.
+    Corner(bool, bool, bool),
 }
 
 #[derive(Clone, Debug, Default, PartialEq)]
@@ -187,23 +189,14 @@ fn handles(r: Rect) -> [(Pos2, bool, bool); 4] {
     [(r.left_top(), true, true), (r.right_top(), false, true), (r.left_bottom(), true, false), (r.right_bottom(), false, false)]
 }
 
-/// The rect while a move or resize is in progress.
-fn dragged(r: Rect, grab: Grab, delta: egui::Vec2) -> Rect {
+/// The rect while a move or resize is in progress. With `shift` held a corner keeps the field's
+/// proportions, as it does for comments and stamps. With `alt` held a corner resizes from the center.
+fn dragged(r: Rect, grab: Grab, delta: egui::Vec2, shift: bool, alt: bool) -> Rect {
     match grab {
         Grab::Move => r.translate(delta),
-        Grab::Corner(left, top) => {
-            let mut r = r;
-            if left {
-                r.min.x += delta.x;
-            } else {
-                r.max.x += delta.x;
-            }
-            if top {
-                r.min.y += delta.y;
-            } else {
-                r.max.y += delta.y;
-            }
-            Rect::from_two_pos(r.min, r.max)
+        Grab::Corner(left, top, _) => {
+            let handle = (if left { -1 } else { 1 }, if top { -1 } else { 1 });
+            comments::resized(r, handle, delta, comments::corner_ratio(r, None, shift), alt)
         }
         Grab::Draw(_) | Grab::Select(_) => r,
     }
@@ -295,7 +288,9 @@ pub(crate) fn page_input(
                     let Some(w) = form.iter().find(|f| f.name == name).and_then(|f| f.widgets.get(wi)) else { return out };
                     let delta = end - start;
                     if delta.length() >= 1.0 {
-                        let r = dragged(screen_rect(xf, info, page, w.rect), grab, delta);
+                        let shift = ui.input(|i| i.modifiers.shift);
+                        let alt = ui.input(|i| i.modifiers.alt);
+                        let r = dragged(screen_rect(xf, info, page, w.rect), grab, delta, shift, alt);
                         let rect = user_rect(xf, info, page, r);
                         view.pending_edit =
                             Some(Edit::SetFieldProps { name, props: Box::new(FieldProps { rect: Some((wi, rect)), ..Default::default() }) });
@@ -365,8 +360,9 @@ pub(crate) fn page_input(
     }
     if resp.drag_started() {
         let origin = ui.input(|i| i.pointer.press_origin()).unwrap_or(p);
+        let alt = ui.input(|i| i.modifiers.alt);
         if let Some((_, left, top)) = selected_rect.and_then(|r| handles(r).into_iter().find(|(c, ..)| c.distance(origin) <= 6.0)) {
-            prep.grab = Some((page, Grab::Corner(left, top), origin));
+            prep.grab = Some((page, Grab::Corner(left, top, alt), origin));
             out.consumed = true;
         } else if let Some((f, wi)) = form.iter().find_map(|f| {
             f.widgets
@@ -521,7 +517,12 @@ pub(crate) fn paint_page(ui: &egui::Ui, painter: &egui::Painter, xf: &PageXform,
             let selected = prep.selected.as_ref().is_some_and(|(n, i)| n == &f.name && *i == wi);
             let also = prep.also.iter().any(|(n, i)| n == &f.name && *i == wi);
             if selected && let (Some((_, g, start)), Some(p)) = (grab, pointer) {
-                r = dragged(r, g, p - start);
+                let shift = ui.input(|i| i.modifiers.shift);
+                let alt = match g {
+                    Grab::Corner(_, _, a) => a,
+                    _ => false,
+                };
+                r = dragged(r, g, p - start, shift, alt);
             }
             painter.rect_filled(r, CornerRadius::ZERO, FIELD_FILL);
             painter.rect_stroke(
