@@ -7945,8 +7945,10 @@ name = "xtask"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "base64 0.22.1",
  "lopdf",
  "png 0.18.1",
+ "roxmltree",
  "serde",
  "serde_json",
  "sha2 0.11.0",
