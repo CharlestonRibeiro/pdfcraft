@@ -1,99 +1,88 @@
-<p align="center">
-  <a href="https://getartcraft.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
-    </picture>
-  </a>
-</p>
-
-
 <h1 align="center">PdfCraft</h1>
 
 <p align="center">
-  <b>The PDF workbench; an open-source, clean-room reimplementation of Adobe Acrobat, rebuilt in pure Rust.</b><br>
-  Read, organize, combine, split and secure PDFs in a fast, native app, written in Rust from the ground up.<br>
-  macOS · Windows · Linux · FreeBSD · the web
+  <b>A bancada de PDF: uma reimplementação clean-room e de código aberto do Adobe Acrobat, refeita em Rust puro.</b><br>
+  Leia, organize, combine, divida e proteja PDFs em um app nativo e rápido, escrito em Rust do zero.<br>
+  macOS · Windows · Linux · FreeBSD · web
 </p>
 
 <p align="center">
-  <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-12a58a">
-  <img alt="Written in Rust" src="https://img.shields.io/badge/written%20in-Rust-0a7563">
-  <img alt="Platforms: macOS, Windows, Linux, FreeBSD, web" src="https://img.shields.io/badge/runs%20on-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20FreeBSD%20%C2%B7%20web-12a58a">
-  <img alt="No account, no telemetry" src="https://img.shields.io/badge/no%20account-no%20telemetry-0a7563">
+  <img alt="Licença: MIT OU Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-12a58a">
+  <img alt="Escrito em Rust" src="https://img.shields.io/badge/written%20in-Rust-0a7563">
+  <img alt="Plataformas: macOS, Windows, Linux, FreeBSD, web" src="https://img.shields.io/badge/runs%20on-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20FreeBSD%20%C2%B7%20web-12a58a">
+  <img alt="Sem conta, sem telemetria" src="https://img.shields.io/badge/no%20account-no%20telemetry-0a7563">
 </p>
 
-<p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
-</p>
+> [!NOTE]
+> **Cópia privada** de [storytold/pdfcraft](https://github.com/storytold/pdfcraft), com o README traduzido para o português. O projeto original é mantido pela equipe ArtCraft.
 
 <p align="center">
-  <a href="https://getartcraft.com/apps/pdfcraft"><b>PdfCraft on getartcraft.com</b></a> ·
+  <a href="https://getartcraft.com/apps/pdfcraft"><b>PdfCraft no getartcraft.com</b></a> ·
   <a href="https://getartcraft.com/">ArtCraft</a> ·
-  <a href="https://getartcraft.com/apps">All Crafting Apps</a>
+  <a href="https://getartcraft.com/apps">Todos os Crafting Apps</a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/images/pdfcraft-viewer.png" alt="PdfCraft with the PdfCraft Showcase cover page open, the All tools panel on the left and 20 threaded comments on the right" width="100%">
+  <img src="docs/images/pdfcraft-viewer.png" alt="PdfCraft com a capa do PdfCraft Showcase aberta, o painel Todas as ferramentas à esquerda e 20 comentários em conversas à direita" width="100%">
   <br>
-  <sub>The PdfCraft Showcase, a 13-page specimen PDF, open with the All tools panel and threaded comments.</sub>
+  <sub>O PdfCraft Showcase, um PDF de demonstração de 13 páginas, aberto com o painel Todas as ferramentas e comentários em conversas.</sub>
 </p>
 
 > [!NOTE]
-> **ArtCraft is a community of artists from all walks of life.** Digital, generative, music,
-> games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**
+> **A ArtCraft é uma comunidade de artistas de todos os tipos.** Digital, generativa, música,
+> games &mdash; se você cria coisas, você é um de nós. **[Venha dar um oi no Discord](https://discord.gg/artcraft).**
 
 <p align="center">
-  <a href="#highlights">Highlights</a> ·
-  <a href="#read-anything-beautifully">Read</a> ·
-  <a href="#find-it-select-it-copy-it">Find</a> ·
-  <a href="#organize-pages-like-cards-on-a-table">Organize</a> ·
-  <a href="#combine-and-split-without-losing-a-thing">Combine &amp; split</a> ·
-  <a href="#open-protected-documents-and-respect-their-rules">Protect</a> ·
-  <a href="#comments-forms-layers-and-attachments">Forms &amp; layers</a> ·
-  <a href="#runs-everywhere-stays-yours">Everywhere</a> ·
-  <a href="#built-for-agents-too">Agents</a> ·
-  <a href="#how-its-built">How it's built</a> ·
-  <a href="#get-started">Get started</a> ·
-  <a href="#whats-next">What's next</a> ·
+  <a href="#destaques">Destaques</a> ·
+  <a href="#leia-qualquer-coisa-com-capricho">Leitura</a> ·
+  <a href="#encontre-selecione-copie">Busca</a> ·
+  <a href="#organize-páginas-como-cartas-na-mesa">Organizar</a> ·
+  <a href="#combine-e-divida-sem-perder-nada">Combinar e dividir</a> ·
+  <a href="#abra-documentos-protegidos-e-respeite-as-regras-deles">Proteção</a> ·
+  <a href="#comentários-formulários-camadas-e-anexos">Formulários e camadas</a> ·
+  <a href="#roda-em-todo-lugar-continua-seu">Em todo lugar</a> ·
+  <a href="#feito-também-para-agentes">Agentes</a> ·
+  <a href="#como-é-construído">Como é construído</a> ·
+  <a href="#primeiros-passos">Primeiros passos</a> ·
+  <a href="#próximos-passos">Próximos passos</a> ·
   <a href="#downloads">Downloads</a> ·
-  <a href="#the-crafting-apps">Crafting Apps</a>
+  <a href="#os-crafting-apps">Crafting Apps</a>
 </p>
 
 ---
 
-## Community
+## Comunidade
 
-PdfCraft is part of [ArtCraft](https://getartcraft.com). Come say hello, get help and follow development:
+O PdfCraft faz parte da [ArtCraft](https://getartcraft.com). Venha dar um oi, pedir ajuda e acompanhar o desenvolvimento:
 
-- **Discord: [discord.gg/artcraft](https://discord.gg/artcraft)**. This is the fastest way to get help and share feedback. The app has a Discord button in its title bar.
-- **Web page:** [getartcraft.com/apps/pdfcraft](https://getartcraft.com/apps/pdfcraft)
-- **Source:** [github.com/storytold/pdfcraft](https://github.com/storytold/pdfcraft)
+- **Discord: [discord.gg/artcraft](https://discord.gg/artcraft)**. É o jeito mais rápido de conseguir ajuda e dar feedback. O app tem um botão do Discord na barra de título.
+- **Página na web:** [getartcraft.com/apps/pdfcraft](https://getartcraft.com/apps/pdfcraft)
+- **Código-fonte:** [github.com/storytold/pdfcraft](https://github.com/storytold/pdfcraft)
 
-The ArtCraft name and logos in `docs/brand/` are trademarks of the ArtCraft Team and are not open source. They may be used only unmodified, and only as part of PdfCraft (see `docs/brand/LICENSE-brand.txt`). Forks and modified versions must remove them.
+O nome e os logotipos ArtCraft em `docs/brand/` são marcas registradas da ArtCraft Team e não são de código aberto. Só podem ser usados sem modificação, e apenas como parte do PdfCraft (veja `docs/brand/LICENSE-brand.txt`). Forks e versões modificadas devem removê-los.
 
-## Highlights
+## Destaques
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### Faithful
-Real-world typography: world scripts, vertical Japanese, colour emoji, gradients, soft masks and transparency. All of it renders the way the author intended.
+### Fiel
+Tipografia do mundo real: escritas do mundo todo, japonês vertical, emoji colorido, gradientes, máscaras suaves e transparência. Tudo é renderizado como o autor quis.
 
 </td>
 <td width="33%" valign="top">
 
-### Fearless
-Every save appends your changes and leaves the original bytes untouched. Writes are atomic, undo runs deep, and nothing is lost if you close by mistake.
+### Sem medo
+Todo salvamento acrescenta suas alterações e deixa os bytes originais intactos. As gravações são atômicas, o desfazer vai longe e nada se perde se você fechar por engano.
 
 </td>
 <td width="33%" valign="top">
 
-### Yours
-No account, no telemetry, no cloud. It works offline and opens instantly. The engine, CLI and app are all open source.
+### Seu
+Sem conta, sem telemetria, sem nuvem. Funciona offline e abre na hora. O motor, a CLI e o app são todos de código aberto.
 
 </td>
 </tr>
@@ -101,101 +90,101 @@ No account, no telemetry, no cloud. It works offline and opens instantly. The en
 
 ---
 
-## Read anything, beautifully
+## Leia qualquer coisa, com capricho
 
-PdfCraft renders PDFs with care for the details that make a page feel right: kerning and ligatures, right-to-left and complex scripts, vertical CJK, colour emoji, shadings, blend modes, soft masks and optional content.
+O PdfCraft renderiza PDFs com atenção aos detalhes que fazem uma página parecer certa: kerning e ligaduras, escritas da direita para a esquerda e complexas, CJK vertical, emoji colorido, sombreamentos, modos de mesclagem, máscaras suaves e conteúdo opcional.
 
 <p align="center">
-  <img src="docs/images/pdfcraft-scripts.png" alt="The Scripts of the World page: Arabic, Hebrew, Devanagari, Thai, Greek, Cyrillic, Chinese, Korean, IPA, Armenian, Georgian and Tamil samples, with vertical Japanese in the right margin" width="100%">
+  <img src="docs/images/pdfcraft-scripts.png" alt="A página Escritas do Mundo: amostras em árabe, hebraico, devanágari, tailandês, grego, cirílico, chinês, coreano, AFI, armênio, georgiano e tâmil, com japonês vertical na margem direita" width="100%">
   <br>
-  <sub>Twelve writing systems on one page, plus vertical Japanese, at 125%.</sub>
+  <sub>Doze sistemas de escrita em uma página, mais japonês vertical, a 125%.</sub>
 </p>
 
-- **Deep zoom stays sharp.** Large pages render in tiles, so text stays crisp at any magnification.
-- **Built to survive bad files.** Every page renders in isolation and damaged documents are repaired. Across the 983-file pdf.js test corpus the result is 0 crashes.
-- **Layouts for every task:** continuous, single page, two-up, view rotation, full screen and a distraction-free Read mode.
-- **Light and dark themes**, both designed to be easy on the eyes for long sessions.
+- **O zoom profundo continua nítido.** Páginas grandes são renderizadas em blocos, então o texto fica nítido em qualquer ampliação.
+- **Feito para sobreviver a arquivos ruins.** Cada página é renderizada isoladamente, e documentos danificados são reparados. Nos 983 arquivos do corpus de testes do pdf.js, o resultado é 0 travamentos.
+- **Layouts para cada tarefa:** contínuo, página única, duas páginas, rotação da visualização, tela cheia e um modo Leitura sem distrações.
+- **Temas claro e escuro**, ambos pensados para descansar a vista em sessões longas.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/pdfcraft-twoup.png" alt="Two facing pages in Read mode with the dark theme: the Foreword and the Setting Text chapter with its drop cap and pull quote"></td>
-<td width="50%"><img src="docs/images/pdfcraft-dark.png" alt="The dark theme showing the Code and Images chapter, a syntax-coloured listing and a fractal image, with the comments panel open"></td>
+<td width="50%"><img src="docs/images/pdfcraft-twoup.png" alt="Duas páginas lado a lado no modo Leitura com tema escuro: o Prefácio e o capítulo Compondo Texto, com capitular e citação em destaque"></td>
+<td width="50%"><img src="docs/images/pdfcraft-dark.png" alt="O tema escuro mostrando o capítulo Código e Imagens, uma listagem com realce de sintaxe e uma imagem fractal, com o painel de comentários aberto"></td>
 </tr>
 <tr>
-<td align="center"><sub>Two-up Read mode, ready for long reading</sub></td>
-<td align="center"><sub>The dark theme, with the comments panel open</sub></td>
+<td align="center"><sub>Modo Leitura em duas páginas, pronto para leituras longas</sub></td>
+<td align="center"><sub>O tema escuro, com o painel de comentários aberto</sub></td>
 </tr>
 </table>
 
-## Find it, select it, copy it
+## Encontre, selecione, copie
 
-Search the whole document as you type, step through matches with <kbd>⌘G</kbd>, and select text that comes out in the right reading order. That holds for columns, right-to-left runs and CJK too.
+Pesquise o documento inteiro enquanto digita, percorra os resultados com <kbd>⌘G</kbd> e selecione texto que sai na ordem de leitura correta. Isso vale também para colunas, trechos da direita para a esquerda e CJK.
 
-## Navigate long documents
+## Navegue por documentos longos
 
-Right-click a PDF tab to close it, reopen the last closed file-backed tab, or reveal its file. Closing still asks about unsaved changes. Reopening reads the saved file from disk; it does not restore discarded edits. Reveal selects the file in Explorer or Finder. On Linux and FreeBSD it requests `org.freedesktop.FileManager1.ShowItems`, falling back to opening the containing directory with `xdg-open` when that service is unavailable. Reopen and Reveal are unavailable on the web; Reveal is also unavailable for pathless documents.
+Clique com o botão direito em uma aba de PDF para fechá-la, reabrir a última aba fechada que tinha arquivo ou mostrar o arquivo. Fechar ainda pergunta sobre alterações não salvas. Reabrir lê o arquivo salvo do disco; não restaura edições descartadas. Mostrar seleciona o arquivo no Explorer ou no Finder. No Linux e no FreeBSD, ele chama `org.freedesktop.FileManager1.ShowItems` e, se esse serviço não estiver disponível, abre a pasta com `xdg-open`. Reabrir e Mostrar não estão disponíveis na web; Mostrar também não está disponível para documentos sem caminho.
 
-Bookmarks, page thumbnails and the document's own page labels (i, ii, 1, 2…) keep you oriented in long documents. Search bookmark titles in the Bookmarks panel to find nested entries even when their parents are collapsed. Matches keep their ancestors for context; Clear restores the unfiltered tree without changing its expansion state.
+Marcadores, miniaturas de páginas e os rótulos de página do próprio documento (i, ii, 1, 2…) mantêm você orientado em documentos longos. Pesquise títulos de marcadores no painel Marcadores para achar entradas aninhadas mesmo com os pais recolhidos. Os resultados mantêm os ancestrais para dar contexto; Limpar restaura a árvore sem filtro, sem mudar o que estava expandido.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/pdfcraft-find.png" alt="The find bar showing match 10 of 16 for the word 'type', highlighted in the Expressive Type chapter heading"></td>
-<td width="50%"><img src="docs/images/pdfcraft-bookmarks.png" alt="The Bookmarks panel showing the nested outline of the showcase, with page labels such as Cover, i and ii, next to the Scripts of the World page"></td>
+<td width="50%"><img src="docs/images/pdfcraft-find.png" alt="A barra de busca mostrando o resultado 10 de 16 para a palavra 'type', destacada no título do capítulo Expressive Type"></td>
+<td width="50%"><img src="docs/images/pdfcraft-bookmarks.png" alt="O painel Marcadores mostrando a estrutura aninhada do showcase, com rótulos de página como Cover, i e ii, ao lado da página Escritas do Mundo"></td>
 </tr>
 <tr>
-<td align="center"><sub>Find as you type: match 10 of 16</sub></td>
-<td align="center"><sub>Nested bookmarks with the document's own page labels</sub></td>
+<td align="center"><sub>Busca enquanto digita: resultado 10 de 16</sub></td>
+<td align="center"><sub>Marcadores aninhados com os rótulos de página do próprio documento</sub></td>
 </tr>
 </table>
 
 ---
 
-## Organize pages like cards on a table
+## Organize páginas como cartas na mesa
 
-Open **Organize pages** to see every page at once:
-- **Select pages:** click, <kbd>⌘</kbd>-click or <kbd>⇧</kbd>-click.
-- **Change them:** rotate, delete, insert blank pages, insert pages from another file, and move them earlier or later.
-- **Undo anything:** <kbd>⌘Z</kbd>, then save.
+Abra **Organizar páginas** para ver todas as páginas de uma vez:
+- **Selecione páginas:** clique, <kbd>⌘</kbd>-clique ou <kbd>⇧</kbd>-clique.
+- **Altere-as:** gire, exclua, insira páginas em branco, insira páginas de outro arquivo e mova-as para antes ou depois.
+- **Desfaça qualquer coisa:** <kbd>⌘Z</kbd>, e depois salve.
 
 <p align="center">
-  <img src="docs/images/pdfcraft-organize.png" alt="The Organize pages grid with the showcase's pages as thumbnails, three of them selected, and the page toolbar above" width="100%">
+  <img src="docs/images/pdfcraft-organize.png" alt="A grade Organizar páginas com as páginas do showcase como miniaturas, três delas selecionadas, e a barra de ferramentas de página acima" width="100%">
   <br>
-  <sub>Organize pages with three pages selected and the page tools in the toolbar above.</sub>
+  <sub>Organizar páginas com três páginas selecionadas e as ferramentas de página na barra acima.</sub>
 </p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**Undo that goes the distance.** Each change is one step in a history you can walk backwards and forwards. The Edit menu names the step ("Undo Rotate pages"), and undo still works after you save.
+**Um desfazer que vai longe.** Cada alteração é uma etapa em um histórico que você pode percorrer para trás e para frente. O menu Editar dá nome à etapa ("Desfazer Girar páginas"), e o desfazer continua funcionando depois de salvar.
 
-**Saves you can trust:**
-- *Incremental:* the original bytes stay byte-for-byte intact.
-- *Atomic:* the file is written to a temporary copy, then swapped in.
-- *Verified:* independently checked with qpdf, on every CI run.
+**Salvamentos em que você pode confiar:**
+- *Incremental:* os bytes originais ficam intactos, byte a byte.
+- *Atômico:* o arquivo é gravado em uma cópia temporária e depois substituído.
+- *Verificado:* conferido de forma independente com o qpdf, em toda execução da CI.
 
-When open documents exceed the window width, scroll over the tab strip with the mouse wheel or trackpad, or use its horizontal scrollbar. Opening or switching to a document brings its tab into view.
+Quando os documentos abertos passam da largura da janela, role sobre a faixa de abas com a roda do mouse ou o trackpad, ou use a barra de rolagem horizontal dela. Abrir ou mudar para um documento traz a aba dele para a vista.
 
-Unsaved documents carry a dot on their tab, and closing or quitting asks before anything is lost. Changes are autosaved every minute. If PdfCraft ever quits unexpectedly, it offers to recover your work the next time it opens. Encrypted documents stay encrypted on disk.
+Documentos não salvos têm um ponto na aba, e fechar ou sair pergunta antes de perder qualquer coisa. As alterações são salvas automaticamente a cada minuto. Se o PdfCraft fechar inesperadamente, ele oferece recuperar seu trabalho na próxima vez que abrir. Documentos criptografados continuam criptografados no disco.
 
 </td>
-<td width="50%" valign="top"><img src="docs/images/pdfcraft-split.png" alt="The Split document dialog over the organize view, set to one page per file and reporting that it creates 13 files from 13 pages"><br><sub>Split document: one page per file makes 13 files.</sub></td>
+<td width="50%" valign="top"><img src="docs/images/pdfcraft-split.png" alt="A caixa Dividir documento sobre a visualização de organização, configurada para uma página por arquivo e informando que vai criar 13 arquivos a partir de 13 páginas"><br><sub>Dividir documento: uma página por arquivo gera 13 arquivos.</sub></td>
 </tr>
 </table>
 
-## Combine and split without losing a thing
+## Combine e divida sem perder nada
 
-**Combine files** merges any number of PDFs into one. Each file gets a bookmark, with its own bookmarks nested underneath.
+**Combinar arquivos** junta qualquer número de PDFs em um só. Cada arquivo ganha um marcador, com os próprios marcadores aninhados abaixo.
 
-**Extract** copies the pages you select into a new document. **Split** divides a document every *n* pages, or before the pages you choose.
+**Extrair** copia as páginas que você seleciona para um novo documento. **Dividir** separa um documento a cada *n* páginas, ou antes das páginas que você escolher.
 
-Nothing quietly disappears along the way:
-- links and named destinations are rewired to the copied pages;
-- form fields stay interactive;
-- layers keep their on/off defaults;
-- attachments come along.
+Nada desaparece silenciosamente no caminho:
+- links e destinos nomeados são religados às páginas copiadas;
+- campos de formulário continuam interativos;
+- camadas mantêm seus padrões de ligado/desligado;
+- anexos vão junto.
 
-Every page of a combined document renders pixel-identical to its source.
+Cada página de um documento combinado é renderizada idêntica, pixel a pixel, à de origem.
 
 ```sh
 pdfcraft-cli combine report.pdf appendix.pdf --out combined.pdf
@@ -205,116 +194,116 @@ pdfcraft-cli split   report.pdf --every 10 --out-dir parts/
 
 ---
 
-## Open protected documents and respect their rules
+## Abra documentos protegidos e respeite as regras deles
 
-PdfCraft implements the PDF standard security handler completely:
-- every revision, from 40-bit RC4 to AES-256;
-- user and owner passwords, including Unicode passwords normalised with SASLprep;
-- crypt filters and attachment-only encryption.
+O PdfCraft implementa por completo o manipulador de segurança padrão do PDF:
+- todas as revisões, de RC4 de 40 bits a AES-256;
+- senhas de usuário e de proprietário, incluindo senhas Unicode normalizadas com SASLprep;
+- filtros de criptografia e criptografia só de anexos.
 
-Documents restricted by their author show a clear notice, and PdfCraft honours their permissions. Enter the owner password and the restrictions lift. Edits to encrypted documents are saved encrypted, under the same keys.
+Documentos restringidos pelo autor mostram um aviso claro, e o PdfCraft respeita as permissões deles. Digite a senha de proprietário e as restrições são removidas. Edições em documentos criptografados são salvas criptografadas, com as mesmas chaves.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="docs/images/pdfcraft-properties.png" alt="The Document Properties dialog on its Description tab, with editable title, author, subject and keywords, and tabs for Security, Fonts and Advanced"><br><sub>Document Properties, Description tab</sub></td>
+<td width="50%" valign="top"><img src="docs/images/pdfcraft-properties.png" alt="A caixa Propriedades do Documento na aba Descrição, com título, autor, assunto e palavras-chave editáveis, e abas para Segurança, Fontes e Avançado"><br><sub>Propriedades do Documento, aba Descrição</sub></td>
 <td width="50%" valign="top">
 
-**Document Properties** shows:
-- the document's title, author, subject and keywords, which you can edit;
-- the fonts it uses and whether each is embedded;
-- PDF version, page size, tags, fields, layers and attachments;
-- the full security picture: encryption method, which password opened it, and each permission.
+**Propriedades do Documento** mostra:
+- o título, o autor, o assunto e as palavras-chave do documento, que você pode editar;
+- as fontes usadas e se cada uma está incorporada;
+- versão do PDF, tamanho da página, tags, campos, camadas e anexos;
+- o quadro completo de segurança: método de criptografia, qual senha o abriu e cada permissão.
 
 </td>
 </tr>
 </table>
 
-## Comments, forms, layers and attachments
+## Comentários, formulários, camadas e anexos
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/pdfcraft-forms.png" alt="The Interactive Form page with highlighted text fields, checkboxes, radio buttons, a list and a signature field, and the Fields panel listing all 13 fields and their values"></td>
-<td width="50%"><img src="docs/images/pdfcraft-layers.png" alt="The Review and Markup page with highlights, shapes, ink and an APPROVED stamp under a DRAFT watermark, and the Layers panel with Draft watermark and Print-only notes"></td>
+<td width="50%"><img src="docs/images/pdfcraft-forms.png" alt="A página Formulário Interativo com campos de texto destacados, caixas de seleção, botões de opção, uma lista e um campo de assinatura, e o painel Campos listando os 13 campos e seus valores"></td>
+<td width="50%"><img src="docs/images/pdfcraft-layers.png" alt="A página Revisão e Marcação com realces, formas, tinta e um carimbo APPROVED sob uma marca d'água DRAFT, e o painel Camadas com marca d'água Draft e notas só para impressão"></td>
 </tr>
 <tr>
-<td valign="top"><b>Forms</b>: every field with its current value, field highlighting, and checkboxes, radio buttons, lists and signatures drawn the way their author designed them.</td>
-<td valign="top"><b>Layers</b>: switch optional content on and off and the page re-renders instantly. <b>Comments</b> appear as threaded conversations, and <b>attachments</b> can be opened or saved.</td>
+<td valign="top"><b>Formulários</b>: todos os campos com o valor atual, destaque de campos, e caixas de seleção, botões de opção, listas e assinaturas desenhados do jeito que o autor projetou.</td>
+<td valign="top"><b>Camadas</b>: ligue e desligue o conteúdo opcional e a página é renderizada de novo na hora. Os <b>comentários</b> aparecem como conversas, e os <b>anexos</b> podem ser abertos ou salvos.</td>
 </tr>
 </table>
 
-## Every tool, one keystroke away
+## Todas as ferramentas a uma tecla de distância
 
-Press <kbd>⌘K</kbd> to search every tool and command, or browse the **All tools** catalogue. Tools that are still in development are marked with the milestone that will ship them.
+Pressione <kbd>⌘K</kbd> para pesquisar todas as ferramentas e comandos, ou navegue pelo catálogo **Todas as ferramentas**. As ferramentas ainda em desenvolvimento são marcadas com o marco em que vão chegar.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/pdfcraft-palette.png" alt="The command palette searching for 'page', listing Page grid, Page labels, Rotate pages, Insert pages, Delete pages, Extract pages and more, each with the tool it belongs to"></td>
-<td width="50%"><img src="docs/images/pdfcraft-tools.png" alt="The Welcome to PdfCraft home screen with recommended tools, a recent file, a privacy note, and the full tool catalogue in the side panel"></td>
+<td width="50%"><img src="docs/images/pdfcraft-palette.png" alt="A paleta de comandos pesquisando 'page', listando Grade de páginas, Rótulos de página, Girar páginas, Inserir páginas, Excluir páginas, Extrair páginas e mais, cada um com a ferramenta a que pertence"></td>
+<td width="50%"><img src="docs/images/pdfcraft-tools.png" alt="A tela inicial Bem-vindo ao PdfCraft com ferramentas recomendadas, um arquivo recente, uma nota de privacidade e o catálogo completo de ferramentas no painel lateral"></td>
 </tr>
 <tr>
-<td align="center"><sub>The <kbd>⌘K</kbd> command palette</sub></td>
-<td align="center"><sub>The home screen and the All tools catalogue</sub></td>
+<td align="center"><sub>A paleta de comandos <kbd>⌘K</kbd></sub></td>
+<td align="center"><sub>A tela inicial e o catálogo Todas as ferramentas</sub></td>
 </tr>
 </table>
 
 ---
 
-## Runs everywhere, stays yours
+## Roda em todo lugar, continua seu
 
-- **Native on macOS, Windows, Linux and FreeBSD**, and **in the browser** through WebAssembly, from the same Rust codebase. Windows builds come for x64, x86 and ARM64 (Windows on ARM, no emulation); every ARM64 change is tested on ARM64 hardware in CI.
-- **Private by design.** Documents never leave your machine. There's no account, no telemetry and no cloud processing.
-- **Engine first.** Parsing, rendering and editing live in reusable library crates. The interface is one swappable layer on top.
-- **Scriptable.** The `pdfcraft-cli` tool (see [Built for agents, too](#built-for-agents-too)) covers inspecting, rendering, extracting text, editing, combining, extracting pages and splitting. Robustness sweeps run on the same engine as the app.
+- **Nativo no macOS, Windows, Linux e FreeBSD**, e **no navegador** via WebAssembly, a partir do mesmo código Rust. As builds para Windows existem em x64, x86 e ARM64 (Windows em ARM, sem emulação); toda mudança em ARM64 é testada em hardware ARM64 na CI.
+- **Privado por design.** Os documentos nunca saem da sua máquina. Não há conta, telemetria nem processamento na nuvem.
+- **Motor em primeiro lugar.** Leitura, renderização e edição ficam em crates de biblioteca reutilizáveis. A interface é uma camada substituível por cima.
+- **Programável.** A ferramenta `pdfcraft-cli` (veja [Feito também para agentes](#feito-também-para-agentes)) cobre inspeção, renderização, extração de texto, edição, combinação, extração de páginas e divisão. As varreduras de robustez rodam no mesmo motor do app.
 
 ```sh
-pdfcraft-cli info  form.pdf                                  # structure as JSON
-pdfcraft-cli text  paper.pdf --page 3                        # reading-order text
+pdfcraft-cli info  form.pdf                                  # estrutura em JSON
+pdfcraft-cli text  paper.pdf --page 3                        # texto na ordem de leitura
 pdfcraft-cli edit  in.pdf --rotate 1,2:90 --delete 5 --title "Q3" --out out.pdf
 ```
 
 ---
 
-## Built for agents, too
+## Feito também para agentes
 
-Every engine feature is reachable without the GUI, through one table of JSON-Schema-described tools: open, inspect, render pages to PNG, extract and find text, rotate, delete, move and insert pages, edit bookmarks and page labels, add, reply to, restyle and delete comments (highlight a phrase just by naming it), list and fill in form fields, protect with passwords, set metadata, undo and redo, save, combine, extract and split. Three front doors share it:
+Todo recurso do motor pode ser usado sem a interface gráfica, por uma única tabela de ferramentas descritas com JSON Schema: abrir, inspecionar, renderizar páginas em PNG, extrair e buscar texto, girar, excluir, mover e inserir páginas, editar marcadores e rótulos de página, adicionar, responder, mudar o estilo e excluir comentários (realce uma frase só dizendo qual é), listar e preencher campos de formulário, proteger com senha, definir metadados, desfazer e refazer, salvar, combinar, extrair e dividir. Três portas de entrada compartilham essa tabela:
 
-- **`pdfcraft-cli run`**, for one-off calls and JSON scripts:
+- **`pdfcraft-cli run`**, para chamadas avulsas e scripts JSON:
 
   ```sh
-  pdfcraft-cli tools                                        # every tool and its JSON Schema
-  pdfcraft-cli run text_find doc=1 query=invoice            # key=value; values parse as JSON
-  pdfcraft-cli run --script review.json                     # e.g. comment_add {"type": "highlight", "find": "total due"}
-  pdfcraft-cli run --script steps.json --root ./work        # several steps in one session
-  pdfcraft-cli run --script steps.json --report             # one JSON document: per step its number, tool, status, result or error
+  pdfcraft-cli tools                                        # todas as ferramentas e seus JSON Schemas
+  pdfcraft-cli run text_find doc=1 query=invoice            # chave=valor; os valores são lidos como JSON
+  pdfcraft-cli run --script review.json                     # ex.: comment_add {"type": "highlight", "find": "total due"}
+  pdfcraft-cli run --script steps.json --root ./work        # várias etapas em uma sessão
+  pdfcraft-cli run --script steps.json --report             # um documento JSON: por etapa, número, ferramenta, status, resultado ou erro
   ```
 
-  With `--root`, every file the script's steps read or write stays in that directory, including the PNG a step saves with `"out"` (the script itself is read from wherever you name it).
+  Com `--root`, todo arquivo que as etapas do script leem ou gravam fica nesse diretório, incluindo o PNG que uma etapa salva com `"out"` (o próprio script é lido de onde você indicar).
 
-- **An MCP server**, for AI agents such as Claude. **It is opt-in:** PdfCraft never starts it on its own, and it opens no network port. It runs only while an agent launches `pdfcraft-cli mcp`, talks over stdin/stdout, and stops when the agent disconnects. To enable it, add it to your agent's MCP configuration:
+- **Um servidor MCP**, para agentes de IA como o Claude. **Ele é opcional:** o PdfCraft nunca o inicia sozinho, e ele não abre nenhuma porta de rede. Só roda enquanto um agente executa `pdfcraft-cli mcp`, se comunica por stdin/stdout e para quando o agente desconecta. Para ativar, adicione-o à configuração MCP do seu agente:
 
   ```json
   { "mcpServers": { "pdfcraft": { "command": "pdfcraft-cli", "args": ["mcp", "--root", "/path/to/your/pdfs"] } } }
   ```
 
-  `--compact` shrinks the tool list the agent has to read: `tools/list` returns about ten core tools plus `tool_search` and `tool_call`, which find and run every other tool, so the list costs far fewer tokens. Every tool still works.
+  `--compact` reduz a lista de ferramentas que o agente precisa ler: `tools/list` retorna cerca de dez ferramentas principais mais `tool_search` e `tool_call`, que encontram e executam todas as outras, então a lista custa muito menos tokens. Todas as ferramentas continuam funcionando.
 
-  `--root` confines every file the agent can read or write to one directory. Builds that should not include the server at all can use `cargo build -p pdfcraft-cli --no-default-features`.
+  `--root` restringe todos os arquivos que o agente pode ler ou gravar a um diretório. Builds que não devem incluir o servidor podem usar `cargo build -p pdfcraft-cli --no-default-features`.
 
-- **The Rust API** (`pdfcraft_automation::Automation::call`), for embedding.
+- **A API Rust** (`pdfcraft_automation::Automation::call`), para incorporar em outros programas.
 
-Edits stay in memory, undoable, until `doc_save`. Saving to the same file appends an incremental update, so the original bytes are preserved, and the write is atomic. Unsaved changes are never discarded silently.
+As edições ficam em memória, podendo ser desfeitas, até `doc_save`. Salvar no mesmo arquivo acrescenta uma atualização incremental, então os bytes originais são preservados, e a gravação é atômica. Alterações não salvas nunca são descartadas em silêncio.
 
-### Driving the app itself
+### Controlando o próprio app
 
-Start the desktop app with `pdfcraft --control ~/.pdfcraft-control.json` and an agent can see and operate the real interface: the widget tree with labels and positions (from the accessibility tree), clicks, typing, keys, commands, view options and screenshots. This is also off by default. It listens only on loopback, and every connection must present the random token written to that file, which only you can read.
+Inicie o app desktop com `pdfcraft --control ~/.pdfcraft-control.json` e um agente pode ver e operar a interface real: a árvore de widgets com rótulos e posições (da árvore de acessibilidade), cliques, digitação, teclas, comandos, opções de visualização e capturas de tela. Isso também vem desligado. Ele só escuta em loopback, e toda conexão precisa apresentar o token aleatório gravado naquele arquivo, que só você pode ler.
 
-Keep the control file in a folder only you can write, not a shared one such as `/tmp`: another user could create the file there first and receive your commands. `pdfcraft-cli ui` refuses a control file that is a symbolic link, and on macOS, Linux and FreeBSD one that another user owns or can read or write. The app doesn't start if it can't write the file.
+Guarde o arquivo de controle em uma pasta onde só você pode gravar, não em uma compartilhada como `/tmp`: outro usuário poderia criar o arquivo lá antes e receber seus comandos. `pdfcraft-cli ui` recusa um arquivo de controle que seja link simbólico e, no macOS, Linux e FreeBSD, um que pertença a outro usuário ou que outro usuário possa ler ou gravar. O app não inicia se não conseguir gravar o arquivo.
 
 ```sh
-pdfcraft-cli ui --control ~/.pdfcraft-control.json inspect query=rotate      # find widgets
+pdfcraft-cli ui --control ~/.pdfcraft-control.json inspect query=rotate      # encontra widgets
 pdfcraft-cli ui --control ~/.pdfcraft-control.json click label="Organize pages"
 pdfcraft-cli ui --control ~/.pdfcraft-control.json key key=K modifiers='["command"]'
-pdfcraft-cli ui --control ~/.pdfcraft-control.json command id=comment.square   # pick a tool, then draw:
+pdfcraft-cli ui --control ~/.pdfcraft-control.json command id=comment.square   # escolhe uma ferramenta e depois desenha:
 pdfcraft-cli ui --control ~/.pdfcraft-control.json drag from='[400,300]' to='[600,420]'
 pdfcraft-cli ui --control ~/.pdfcraft-control.json screenshot --out window.png
 pdfcraft-cli ui --control ~/.pdfcraft-control.json resize width=1200 height=800
@@ -323,88 +312,88 @@ pdfcraft-cli ui --control ~/.pdfcraft-control.json inspect focused=true
 pdfcraft-cli ui --control ~/.pdfcraft-control.json quit
 ```
 
-`ui.dock` arranges the `tools` and `inspector` panels; `canvas` is the protected document view.
-Each per-panel request requires a `panel` ID and an `operation`: `open`, `close`,
-`activate`, `float` with `rect: [x, y, width, height]`, or `move` with `target` and
-`zone: center|left|right|top|bottom`. For example,
-`{"operation":"float","panel":"tools","rect":[100,100,320,440]}` floats Tools.
-`ui.dock.reset` restores the default
-arrangement. The control channel accepts these methods directly; `ui.command` also accepts
-`{"id":"ui.dock","params":{...}}`. Saved preferences retain groups, active tabs, visibility
-and floating geometry. Invalid requests return an error without changing the document or layout.
+`ui.dock` organiza os painéis `tools` e `inspector`; `canvas` é a visualização protegida do documento.
+Cada requisição por painel exige um ID de `panel` e uma `operation`: `open`, `close`,
+`activate`, `float` com `rect: [x, y, width, height]`, ou `move` com `target` e
+`zone: center|left|right|top|bottom`. Por exemplo,
+`{"operation":"float","panel":"tools","rect":[100,100,320,440]}` deixa Ferramentas flutuando.
+`ui.dock.reset` restaura a organização
+padrão. O canal de controle aceita esses métodos diretamente; `ui.command` também aceita
+`{"id":"ui.dock","params":{...}}`. As preferências salvas guardam grupos, abas ativas, visibilidade
+e geometria flutuante. Requisições inválidas retornam erro sem mudar o documento nem o layout.
 
 
-`resize` requests a native inner-window size in logical points (each dimension must be between 320 and 8192); the window manager may constrain it. `state` reports the observed `window.width`, `window.height` and `window.pixels_per_point`. `focus` accepts exactly one widget `id` or unique enabled, focusable `label`; subsequent `key` requests traverse or activate the actual widgets. `inspect` includes focusability and accepts a `focused` filter. `quit` takes no parameters: clean documents exit normally, while unsaved edits or typing open the existing Save/Don't save/Cancel prompt and return `quitting: false, needs_confirmation: true`. It never silently discards work. Window resizing and application quit are native-only.
+`resize` pede um tamanho interno nativo da janela em pontos lógicos (cada dimensão entre 320 e 8192); o gerenciador de janelas pode limitá-lo. `state` informa `window.width`, `window.height` e `window.pixels_per_point` observados. `focus` aceita exatamente um `id` de widget ou um `label` único, habilitado e focável; as requisições `key` seguintes percorrem ou ativam os widgets reais. `inspect` inclui se o widget é focável e aceita um filtro `focused`. `quit` não recebe parâmetros: documentos sem alterações fecham normalmente, enquanto edições ou digitação não salvas abrem o aviso existente Salvar/Não salvar/Cancelar e retornam `quitting: false, needs_confirmation: true`. Ele nunca descarta trabalho em silêncio. Redimensionar a janela e sair do app só existem na versão nativa.
 
 ---
 
-## How it's built
+## Como é construído
 
-PdfCraft is a Cargo workspace of focused crates, layered so the core never depends on the UI:
+O PdfCraft é um workspace Cargo de crates focados, organizados em camadas para que o núcleo nunca dependa da interface:
 
-| Crate | What it does |
+| Crate | O que faz |
 |---|---|
-| `pdfcraft-filters` | Every PDF stream filter (Flate, LZW, ASCII85, RunLength, predictors), encode and decode, property-tested |
-| `pdfcraft-crypt` | The standard security handler: RC4, AES-128/256, revisions 2–6, permissions |
-| `pdfcraft-cos` | The PDF object layer: tolerant parsing, repair, copy-on-write edits, incremental and full writing |
-| `pdfcraft-organize` | Page operations, combine / extract / split, bookmarks, page labels, document information |
-| `pdfcraft-fonts` | Font metrics and encodings for generated appearances |
-| `pdfcraft-annot` | Comments: builders and appearance streams for notes, text markup, shapes, ink and text boxes; replies, status, edits |
-| `pdfcraft-forms` | Interactive forms: the field model, filling with regenerated appearances, Clear form |
-| `pdfcraft-render` | Rendering, inspection and text extraction with reading order |
-| `pdfcraft-engine` | The façade every frontend uses: sessions, edits, undo, saving, the tool catalogue |
-| `pdfcraft-automation` | Agent control: the headless tool table, `pdfcraft-cli run`, and the opt-in MCP server |
-| `pdfcraft-ui-egui` | The desktop and web interface |
+| `pdfcraft-filters` | Todos os filtros de stream do PDF (Flate, LZW, ASCII85, RunLength, preditores), codificação e decodificação, testados por propriedades |
+| `pdfcraft-crypt` | O manipulador de segurança padrão: RC4, AES-128/256, revisões 2–6, permissões |
+| `pdfcraft-cos` | A camada de objetos do PDF: leitura tolerante, reparo, edições copy-on-write, gravação incremental e completa |
+| `pdfcraft-organize` | Operações de página, combinar / extrair / dividir, marcadores, rótulos de página, informações do documento |
+| `pdfcraft-fonts` | Métricas e codificações de fontes para aparências geradas |
+| `pdfcraft-annot` | Comentários: construtores e streams de aparência para notas, marcação de texto, formas, tinta e caixas de texto; respostas, status, edições |
+| `pdfcraft-forms` | Formulários interativos: o modelo de campos, preenchimento com aparências regeneradas, Limpar formulário |
+| `pdfcraft-render` | Renderização, inspeção e extração de texto com ordem de leitura |
+| `pdfcraft-engine` | A fachada que todo front-end usa: sessões, edições, desfazer, salvar, o catálogo de ferramentas |
+| `pdfcraft-automation` | Controle por agentes: a tabela de ferramentas sem interface, `pdfcraft-cli run` e o servidor MCP opcional |
+| `pdfcraft-ui-egui` | A interface desktop e web |
 
-**Quality gates.** Every change passes the same automated checks:
-- formatting, and Clippy with warnings as errors;
-- 200+ unit, property and UI tests;
-- crate-layering rules and a WebAssembly build check;
-- an asset-licence audit.
+**Critérios de qualidade.** Toda mudança passa pelas mesmas verificações automáticas:
+- formatação, e Clippy com avisos tratados como erros;
+- mais de 200 testes unitários, de propriedade e de interface;
+- regras de camadas entre crates e verificação da build WebAssembly;
+- uma auditoria das licenças dos recursos.
 
-On top of those, two corpus sweeps run over real-world files:
-- **Opening and rendering:** of the 983 pdf.js test files, 963 open and render cleanly, with 0 crashes.
-- **Open, edit and save round trips:** 958 succeed.
+Além disso, duas varreduras de corpus rodam sobre arquivos reais:
+- **Abrir e renderizar:** dos 983 arquivos de teste do pdf.js, 963 abrem e renderizam sem problemas, com 0 travamentos.
+- **Ida e volta de abrir, editar e salvar:** 958 dão certo.
 
-The output is verified against independent implementations: hayro and qpdf on every CI run, and
-poppler over the corpus on demand (`cargo xtask text-oracle`).
+A saída é conferida contra implementações independentes: hayro e qpdf em toda execução da CI, e
+poppler sobre o corpus quando solicitado (`cargo xtask text-oracle`).
 
-PdfCraft is a clean-room implementation. Its behaviour comes from the ISO 32000 specification and black-box observation, never from anyone else's code. Every icon, font and image is openly licensed and listed in [ATTRIBUTION.md](ATTRIBUTION.md).
+O PdfCraft é uma implementação clean-room. Seu comportamento vem da especificação ISO 32000 e de observação de caixa-preta, nunca do código de outra pessoa. Todos os ícones, fontes e imagens têm licença aberta e estão listados em [ATTRIBUTION.md](ATTRIBUTION.md).
 
-## Get started
+## Primeiros passos
 
-Building needs Rust 1.95 or later.
+Para compilar é preciso Rust 1.95 ou mais recente.
 
 ```sh
 git clone https://github.com/storytold/pdfcraft
 cd pdfcraft
-cargo xtask models                                # fetch the OCR models Scan & OCR needs (release builds include them)
-cargo run --release -p pdfcraft -- some.pdf     # desktop app
-cargo xtask demo-pdf                              # build the showcase PDF used in these screenshots
-cargo xtask screenshots                           # regenerate every screenshot in this README
+cargo xtask models                                # baixa os modelos de OCR de que Digitalizar e OCR precisa (as builds de release já incluem)
+cargo run --release -p pdfcraft -- some.pdf     # app desktop
+cargo xtask demo-pdf                              # gera o PDF de demonstração usado nestas capturas
+cargo xtask screenshots                           # gera de novo todas as capturas deste README
 ```
 
-The interface language is chosen in **Menu → Edit → Preferences…** (Command-comma on macOS,
-Ctrl-comma elsewhere, also with no document open; Auto follows the system language;
-see [docs/localization.md](docs/localization.md)) and saved. Japanese covers commands,
-dialogs, panels and keyboard shortcuts. Command search accepts the translated label, the
-English label and the stable command id; filenames, PDF contents, author names, custom
-action names and error details from the engine or the operating system keep their own text.
+O idioma da interface é escolhido em **Menu → Editar → Preferências…** (Command-vírgula no macOS,
+Ctrl-vírgula nos outros, também sem documento aberto; Automático segue o idioma do sistema;
+veja [docs/localization.md](docs/localization.md)) e fica salvo. O japonês cobre comandos,
+caixas de diálogo, painéis e atalhos de teclado. A busca de comandos aceita o rótulo traduzido, o
+rótulo em inglês e o id estável do comando; nomes de arquivos, conteúdo dos PDFs, nomes de autores, nomes de ações
+personalizadas e detalhes de erro do motor ou do sistema operacional mantêm o texto original.
 
-Japanese fonts come from [craft-fonts](https://github.com/storytold/craft-fonts), an optional build
-input that every release includes. To build with them (Japanese interface text, and Japanese text in
-edited PDFs):
+As fontes japonesas vêm do [craft-fonts](https://github.com/storytold/craft-fonts), uma entrada opcional
+de build que toda release inclui. Para compilar com elas (texto da interface em japonês e texto em japonês em
+PDFs editados):
 
 ```sh
 git clone https://github.com/storytold/craft-fonts ../craft-fonts
 CRAFT_FONTS_DIR=../craft-fonts cargo run --release -p pdfcraft -- some.pdf
 ```
 
-Each [GitHub release](https://github.com/storytold/pdfcraft/releases) has ready-made builds for macOS,
-Windows, Linux (AppImage, Flatpak, `.deb`, `.rpm` and a tarball), FreeBSD and the web; see
-[Downloads](#downloads). On Gentoo, the community [::snakebyte
-overlay](https://github.com/switch87/snakebyte-overlay) packages the Linux release as
-`app-text/pdfcraft-bin` (not maintained by the PdfCraft team):
+Cada [release no GitHub](https://github.com/storytold/pdfcraft/releases) tem builds prontas para macOS,
+Windows, Linux (AppImage, Flatpak, `.deb`, `.rpm` e tarball), FreeBSD e web; veja
+[Downloads](#downloads). No Gentoo, o [overlay ::snakebyte](https://github.com/switch87/snakebyte-overlay)
+da comunidade empacota a release Linux como
+`app-text/pdfcraft-bin` (não é mantido pela equipe do PdfCraft):
 
 ```sh
 eselect repository add snakebyte git https://github.com/switch87/snakebyte-overlay.git
@@ -413,188 +402,187 @@ echo 'app-text/pdfcraft-bin ~amd64' >> /etc/portage/package.accept_keywords/pdfc
 emerge --ask app-text/pdfcraft-bin
 ```
 
-Logs, environment variables and other development notes are in [docs/development.md](docs/development.md).
+Logs, variáveis de ambiente e outras notas de desenvolvimento estão em [docs/development.md](docs/development.md).
 
-## What's next
+## Próximos passos
 
-PdfCraft is young and moving fast. The aim is a workbench where you can view, organize, annotate, fill, sign and edit PDFs, at parity with Acrobat Pro.
+O PdfCraft é novo e está evoluindo rápido. O objetivo é uma bancada onde você possa ver, organizar, anotar, preencher, assinar e editar PDFs, no mesmo nível do Acrobat Pro.
 
-**Where it stands (October 2026), honestly:** PdfCraft is **alpha**. Most of Acrobat Pro's offline features exist in some form (57% of all tracked features, 94% of the must-haves). For everyday work (viewing, commenting, filling and signing forms, organizing pages) it is about 55% of the way to replacing Acrobat; against all of Acrobat Pro, about 49%; for someone who only needs the essentials, about 66%. Every everyday workflow can be completed, but converting and sharing is weak: no Office-to-PDF, and Word export that loses layout.
+**Onde ele está (outubro de 2026), com honestidade:** o PdfCraft está em **alpha**. A maior parte dos recursos offline do Acrobat Pro existe de alguma forma (57% de todos os recursos acompanhados, 94% dos essenciais). Para o trabalho do dia a dia (ver, comentar, preencher e assinar formulários, organizar páginas), ele está a cerca de 55% do caminho para substituir o Acrobat; contra todo o Acrobat Pro, cerca de 49%; para quem só precisa do essencial, cerca de 66%. Todo fluxo do dia a dia pode ser concluído, mas a conversão e o compartilhamento são fracos: sem Office para PDF, e a exportação para Word perde o layout.
 
-- **Good today:** viewing and search; organizing, combining and splitting; most kinds of comment; filling and authoring forms (with sandboxed JavaScript); passwords, redaction and sanitizing; basic digital signatures; printing; the Accessibility Checker; agent control through the CLI and MCP.
-- **Still borrowed:** pages are drawn by the `hayro` crate while our own renderer is built.
-- **Thin or missing:** reliable editing of existing text (especially CJK and right-to-left), OCR beyond Latin script, Office import/export, signature tokens and online long-term validation, Preflight and PDF/X/UA, printing from the web build, physical printer fidelity, and full XFA forms.
-- **Hardening:** fuzzing still turns up crashes and hangs on hostile files; each one is fixed with a regression test. Quality has not yet been compared with Acrobat side by side.
+- **Bom hoje:** visualização e busca; organizar, combinar e dividir; a maioria dos tipos de comentário; preencher e criar formulários (com JavaScript em sandbox); senhas, redação e limpeza; assinaturas digitais básicas; impressão; o Verificador de Acessibilidade; controle por agentes pela CLI e pelo MCP.
+- **Ainda emprestado:** as páginas são desenhadas pelo crate `hayro` enquanto nosso próprio renderizador é construído.
+- **Fraco ou ausente:** edição confiável de texto existente (especialmente CJK e da direita para a esquerda), OCR além da escrita latina, importação/exportação do Office, tokens de assinatura e validação online de longo prazo, Preflight e PDF/X/UA, impressão pela build web, fidelidade em impressoras físicas e formulários XFA completos.
+- **Robustez:** o fuzzing ainda encontra travamentos e congelamentos com arquivos hostis; cada um é corrigido com um teste de regressão. A qualidade ainda não foi comparada lado a lado com o Acrobat.
 
-**Next, in order:** Office-to-PDF and a Word export that keeps layout, the reported bugs and the Chinese interface font, a fidelity harness against Acrobat and the renderer, editing existing content, then the Pro workflows (OCR, Office, Preflight, signatures, accessibility tagging) and 1.0 polish.
+**Próximos, em ordem:** Office para PDF e uma exportação para Word que mantenha o layout, os bugs relatados e a fonte da interface em chinês, um sistema de testes de fidelidade contra o Acrobat e o renderizador, edição de conteúdo existente, e depois os fluxos Pro (OCR, Office, Preflight, assinaturas, tags de acessibilidade) e o acabamento da 1.0.
 
-The summary is in **[ROADMAP.md](ROADMAP.md)**; the full assessment by dimension and area is in [docs/target-app-parity.md](docs/target-app-parity.md), the ranked gaps in [docs/gaps.md](docs/gaps.md), and the milestones in [docs/roadmap.md](docs/roadmap.md).
+O resumo está no **[ROADMAP.md](ROADMAP.md)**; a avaliação completa por dimensão e área está em [docs/target-app-parity.md](docs/target-app-parity.md), as lacunas priorizadas em [docs/gaps.md](docs/gaps.md) e os marcos em [docs/roadmap.md](docs/roadmap.md).
 
 ---
 
 ## Downloads
 
-**New to PdfCraft?** Download it from the [PdfCraft page on getartcraft.com](https://getartcraft.com/apps/pdfcraft). That's the easiest way to install it.
+**Novo no PdfCraft?** Baixe pela [página do PdfCraft no getartcraft.com](https://getartcraft.com/apps/pdfcraft). É o jeito mais fácil de instalar.
 
-**Want a specific build or format?** On GitHub, the [latest release](https://github.com/storytold/pdfcraft/releases/latest) has every build listed below, and [all releases](https://github.com/storytold/pdfcraft/releases) has earlier versions and their notes. `<ver>` in the file names is the version number, and `SHA256SUMS.txt` lists a checksum for every file.
+**Quer uma build ou formato específico?** No GitHub, a [release mais recente](https://github.com/storytold/pdfcraft/releases/latest) tem todas as builds listadas abaixo, e [todas as releases](https://github.com/storytold/pdfcraft/releases) tem as versões anteriores e suas notas. `<ver>` nos nomes dos arquivos é o número da versão, e `SHA256SUMS.txt` lista um checksum para cada arquivo.
 
 ### Windows
 
-| Build | Installer | Portable |
+| Build | Instalador | Portátil |
 |---|---|---|
-| x64 (64-bit Intel/AMD) | `pdfcraft-<ver>-windows-x64.msi` | `pdfcraft-<ver>-windows-x64-portable.zip` |
-| arm64 (Snapdragon and other ARM PCs) | `pdfcraft-<ver>-windows-arm64.msi` | `pdfcraft-<ver>-windows-arm64-portable.zip` |
-| x86 (32-bit) | `pdfcraft-<ver>-windows-x86.msi` | `pdfcraft-<ver>-windows-x86-portable.zip` |
+| x64 (Intel/AMD 64 bits) | `pdfcraft-<ver>-windows-x64.msi` | `pdfcraft-<ver>-windows-x64-portable.zip` |
+| arm64 (Snapdragon e outros PCs ARM) | `pdfcraft-<ver>-windows-arm64.msi` | `pdfcraft-<ver>-windows-arm64-portable.zip` |
+| x86 (32 bits) | `pdfcraft-<ver>-windows-x86.msi` | `pdfcraft-<ver>-windows-x86-portable.zip` |
 
-Installers and executables are code-signed.
+Instaladores e executáveis têm assinatura de código.
 
-The portable zip runs from any folder, a USB stick included. Its `portable.txt` keeps the settings,
-logs and crash recovery in a `PdfCraftData` folder next to `pdfcraft.exe`, so nothing is written to
-`%APPDATA%`; delete that file to use the normal per-user folders.
+O zip portátil roda de qualquer pasta, inclusive de um pendrive. O `portable.txt` dele mantém as configurações,
+os logs e a recuperação de falhas em uma pasta `PdfCraftData` ao lado do `pdfcraft.exe`, então nada é gravado em
+`%APPDATA%`; apague esse arquivo para usar as pastas normais por usuário.
 
-The MSI installs for all users and requires administrator privileges. It adds "Edit with PdfCraft"
-to the right-click menu of PDF files and "Create PDF with PdfCraft…" to the right-click menu of
-images (.png .jpg .jpeg .tif .tiff .gif .bmp .jp2 .j2k .jpx) in File Explorer (on Windows 11, under
-"Show more options"), without changing which app opens them by default. For unattended deployment
-without a desktop shortcut, run from an elevated terminal:
+O MSI instala para todos os usuários e exige privilégios de administrador. Ele adiciona "Editar com o PdfCraft"
+ao menu do botão direito de arquivos PDF e "Criar PDF com o PdfCraft…" ao menu do botão direito de
+imagens (.png .jpg .jpeg .tif .tiff .gif .bmp .jp2 .j2k .jpx) no Explorador de Arquivos (no Windows 11, em
+"Mostrar mais opções"), sem mudar qual app os abre por padrão. Para implantação sem interação
+e sem atalho na área de trabalho, rode em um terminal com privilégios elevados:
 
 ```powershell
 msiexec /i "pdfcraft-<ver>-windows-x64.msi" /qn /norestart INSTALLDESKTOPSHORTCUT=0
 ```
 
-| Property | `=0` leaves out |
+| Propriedade | `=0` deixa de fora |
 |---|---|
-| `INSTALLDESKTOPSHORTCUT` | the all-users desktop shortcut |
-| `INSTALLPDFCONTEXTMENU` | "Edit with PdfCraft" on PDF files |
-| `INSTALLIMAGECONTEXTMENU` | "Create PDF with PdfCraft…" on images |
+| `INSTALLDESKTOPSHORTCUT` | o atalho na área de trabalho para todos os usuários |
+| `INSTALLPDFCONTEXTMENU` | "Editar com o PdfCraft" em arquivos PDF |
+| `INSTALLIMAGECONTEXTMENU` | "Criar PDF com o PdfCraft…" em imagens |
 
-All three are on for a first install. An upgrade keeps what the installed version has: a shortcut
-or menu entry that is there stays, and one that is missing (left out at install, or a desktop
-shortcut someone deleted) stays missing, so you don't need to pass them again. A value on the
-command line always wins: `=1` puts one back and `=0` removes it. Upgrading from a release that
-didn't have a menu yet (0.6.0 and earlier for the PDF menu, 0.2.1 and earlier for the image menu)
-adds it, as a first install would. Use the MSI for your architecture. Per-user installation
-overrides are not supported.
+As três vêm ligadas na primeira instalação. Uma atualização mantém o que a versão instalada tem: um atalho
+ou item de menu que existe continua, e um que falta (deixado de fora na instalação, ou um atalho da área de trabalho
+que alguém apagou) continua faltando, então você não precisa passá-los de novo. Um valor na
+linha de comando sempre vence: `=1` traz de volta e `=0` remove. Atualizar a partir de uma release que
+ainda não tinha o menu (0.6.0 e anteriores para o menu de PDF, 0.2.1 e anteriores para o menu de imagens)
+o adiciona, como uma primeira instalação faria. Use o MSI da sua arquitetura. Substituições de instalação por
+usuário não são suportadas.
 
-**Pin the checksum, not just the version.** Release candidates of a version share its MSI version
-(MSI versions are numbers only, so 1.2.3-rc.1 and 1.2.3 are both 1.2.3), and the installer lets an
-MSI of the same version replace the installed one without asking. Two different `0.7.1` MSIs can't
-be told apart by version, so if your deployment tool checks the file, pin its SHA-256 from
-`SHA256SUMS.txt` (`Get-FileHash <file> -Algorithm SHA256`).
+**Fixe o checksum, não só a versão.** As versões candidatas de uma versão compartilham a versão do MSI
+(versões de MSI são só números, então 1.2.3-rc.1 e 1.2.3 são ambas 1.2.3), e o instalador deixa um
+MSI da mesma versão substituir o instalado sem perguntar. Dois MSIs `0.7.1` diferentes não podem
+ser distinguidos pela versão, então, se a sua ferramenta de implantação confere o arquivo, fixe o SHA-256 dele a partir do
+`SHA256SUMS.txt` (`Get-FileHash <arquivo> -Algorithm SHA256`).
 
-**Signing identities.** The Windows MSIs and both executables are signed through Azure Trusted
-Signing with a certificate issued to `Learning Machines Inc` (Atlanta, Georgia, US). The macOS app
-and command-line tool are signed with the Developer ID `Learning Machines LLC (DJ6XS33FX8)` and
-notarized. The MSI's manufacturer, shown as the publisher in Installed apps, is
+**Identidades de assinatura.** Os MSIs para Windows e os dois executáveis são assinados pelo Azure Trusted
+Signing com um certificado emitido para `Learning Machines Inc` (Atlanta, Geórgia, EUA). O app para macOS
+e a ferramenta de linha de comando são assinados com o Developer ID `Learning Machines LLC (DJ6XS33FX8)` e
+notarizados. O fabricante do MSI, mostrado como editor em Aplicativos instalados, é
 `Learning Machines LLC`.
 
 ### macOS
 
-| Build | File | Notes |
+| Build | Arquivo | Observações |
 |---|---|---|
-| App, universal (Apple silicon + Intel) | `pdfcraft-<ver>-macos-universal.dmg` | Signed and notarized |
-| Command-line tool, universal | `pdfcraft-cli-<ver>-macos-universal.zip` | Signed and notarized |
+| App, universal (Apple silicon + Intel) | `pdfcraft-<ver>-macos-universal.dmg` | Assinado e notarizado |
+| Ferramenta de linha de comando, universal | `pdfcraft-cli-<ver>-macos-universal.zip` | Assinada e notarizada |
 
 ### Linux
 
-| Format | x86_64 | aarch64 (ARM64) | Notes |
+| Formato | x86_64 | aarch64 (ARM64) | Observações |
 |---|---|---|---|
-| AppImage | `pdfcraft-<ver>-linux-x86_64.AppImage` | `pdfcraft-<ver>-linux-aarch64.AppImage` | Runs anywhere; updates itself with [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (`.zsync` files) |
-| Flatpak | `pdfcraft-<ver>-linux-x86_64.flatpak` | `pdfcraft-<ver>-linux-aarch64.flatpak` | Sandboxed; `flatpak install --user <file>` |
+| AppImage | `pdfcraft-<ver>-linux-x86_64.AppImage` | `pdfcraft-<ver>-linux-aarch64.AppImage` | Roda em qualquer lugar; atualiza-se com o [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (arquivos `.zsync`) |
+| Flatpak | `pdfcraft-<ver>-linux-x86_64.flatpak` | `pdfcraft-<ver>-linux-aarch64.flatpak` | Em sandbox; `flatpak install --user <arquivo>` |
 | Debian/Ubuntu | `pdfcraft-<ver>-linux-x86_64.deb` | `pdfcraft-<ver>-linux-aarch64.deb` | |
 | Fedora/RHEL/openSUSE | `pdfcraft-<ver>-linux-x86_64.rpm` | `pdfcraft-<ver>-linux-aarch64.rpm` | |
-| Tarball | `pdfcraft-<ver>-linux-x86_64.tar.gz` | `pdfcraft-<ver>-linux-aarch64.tar.gz` | Unpack anywhere |
-| Command-line tool | `pdfcraft-cli-<ver>-linux-x86_64.tar.gz` | `pdfcraft-cli-<ver>-linux-aarch64.tar.gz` | `pdfcraft-cli` alone (and its opt-in MCP server), for servers, CI and agents |
+| Tarball | `pdfcraft-<ver>-linux-x86_64.tar.gz` | `pdfcraft-<ver>-linux-aarch64.tar.gz` | Descompacte onde quiser |
+| Ferramenta de linha de comando | `pdfcraft-cli-<ver>-linux-x86_64.tar.gz` | `pdfcraft-cli-<ver>-linux-aarch64.tar.gz` | Só o `pdfcraft-cli` (e seu servidor MCP opcional), para servidores, CI e agentes |
 
-RISC-V (riscv64) builds come as tarballs only: `pdfcraft-<ver>-linux-riscv64.tar.gz` and `pdfcraft-cli-<ver>-linux-riscv64.tar.gz`. They are cross-compiled and need glibc 2.39 or newer (Ubuntu 24.04+, Debian 13+).
+As builds RISC-V (riscv64) vêm só como tarballs: `pdfcraft-<ver>-linux-riscv64.tar.gz` e `pdfcraft-cli-<ver>-linux-riscv64.tar.gz`. São feitas com compilação cruzada e precisam de glibc 2.39 ou mais recente (Ubuntu 24.04+, Debian 13+).
 
-Every other Linux build needs glibc 2.35 or newer (Ubuntu 22.04+, Debian 12+, Fedora 36+, RHEL 10).
+Todas as outras builds Linux precisam de glibc 2.35 ou mais recente (Ubuntu 22.04+, Debian 12+, Fedora 36+, RHEL 10).
 
 ### FreeBSD
 
-| Build | File |
+| Build | Arquivo |
 |---|---|
 | x86_64 | `pdfcraft-<ver>-freebsd-x86_64.tar.gz` |
 
 ### Web (WebAssembly)
 
-| Build | File | Notes |
+| Build | Arquivo | Observações |
 |---|---|---|
-| Static site | `pdfcraft-web-<ver>.zip` | Runs in a modern browser; host it on any static server |
+| Site estático | `pdfcraft-web-<ver>.zip` | Roda em um navegador moderno; hospede em qualquer servidor estático |
 
 ---
 
-## The Crafting Apps
+## Os Crafting Apps
 
-PdfCraft is one of the **Crafting Apps**: free, open-source creative tools from the
-[ArtCraft](https://getartcraft.com/) team, each written from scratch in Rust and each able to
-stand on its own.
+O PdfCraft é um dos **Crafting Apps**: ferramentas criativas gratuitas e de código aberto da equipe
+[ArtCraft](https://getartcraft.com/), cada uma escrita do zero em Rust e cada uma capaz de
+funcionar sozinha.
 
-| | App | What it's for | Code | Learn more |
+| | App | Para que serve | Código | Saiba mais |
 |:-:|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | Image editing: layers, masks, type and real PSD files | [GitHub](https://github.com/storytold/photocraft) | [Website](https://getartcraft.com/apps/photocraft) |
-| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | Vector illustration | [GitHub](https://github.com/storytold/vectorcraft) | [Website](https://getartcraft.com/apps/vectorcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | Video editing, color and sound | [GitHub](https://github.com/storytold/filmcraft) | [Website](https://getartcraft.com/apps/filmcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Photo library and raw development | [GitHub](https://github.com/storytold/lightcraft) | [Website](https://getartcraft.com/apps/lightcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | **Reading, organizing and protecting PDFs · you are here** | [GitHub](https://github.com/storytold/pdfcraft) | [Website](https://getartcraft.com/apps/pdfcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics and visual effects | [GitHub](https://github.com/storytold/effectcraft) | [Website](https://getartcraft.com/apps/effectcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Page layout and publishing | [GitHub](https://github.com/storytold/designcraft) | [Website](https://getartcraft.com/apps/designcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | Edição de imagens: camadas, máscaras, texto e arquivos PSD de verdade | [GitHub](https://github.com/storytold/photocraft) | [Site](https://getartcraft.com/apps/photocraft) |
+| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | Ilustração vetorial | [GitHub](https://github.com/storytold/vectorcraft) | [Site](https://getartcraft.com/apps/vectorcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | Edição de vídeo, cor e som | [GitHub](https://github.com/storytold/filmcraft) | [Site](https://getartcraft.com/apps/filmcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Biblioteca de fotos e revelação de raw | [GitHub](https://github.com/storytold/lightcraft) | [Site](https://getartcraft.com/apps/lightcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | **Leitura, organização e proteção de PDFs · você está aqui** | [GitHub](https://github.com/storytold/pdfcraft) | [Site](https://getartcraft.com/apps/pdfcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics e efeitos visuais | [GitHub](https://github.com/storytold/effectcraft) | [Site](https://getartcraft.com/apps/effectcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Diagramação e publicação | [GitHub](https://github.com/storytold/designcraft) | [Site](https://getartcraft.com/apps/designcraft) |
 
-And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video studio for artists who want real control.
+E o próprio [**ArtCraft**](https://getartcraft.com/), nosso estúdio de imagem e vídeo com IA para artistas que querem controle de verdade.
 
 <br>
 
 <p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
+  <a href="https://discord.gg/artcraft"><img alt="Entre na comunidade ArtCraft no Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
-<h3 align="center">Come make things with us</h3>
+<h3 align="center">Venha criar com a gente</h3>
 
 <p align="center">
-  Our Discord is where artists of every kind hang out: people who paint, shoot, draw, cut film,
-  set type, and people still figuring out what they like to make. Share what you're working on,
-  ask for help, tell us what's broken, or tell us what you wish these tools could do.
-  Whatever your medium and however long you've been at it, you're welcome here.
+  Nosso Discord é onde artistas de todo tipo se encontram: gente que pinta, fotografa, desenha, edita filmes,
+  faz tipografia, e gente que ainda está descobrindo o que gosta de criar. Mostre o que você está fazendo,
+  peça ajuda, conte o que está quebrado ou o que você gostaria que essas ferramentas fizessem.
+  Qualquer que seja seu meio e há quanto tempo você está nisso, você é bem-vindo aqui.
 </p>
 
 <p align="center">
   <a href="https://discord.gg/artcraft"><b>discord.gg/artcraft</b></a> ·
   <a href="https://getartcraft.com/">getartcraft.com</a> ·
-  <a href="https://getartcraft.com/apps">The Crafting Apps</a> ·
+  <a href="https://getartcraft.com/apps">Os Crafting Apps</a> ·
   <a href="https://getartcraft.com/apps/pdfcraft">PdfCraft</a>
 </p>
 
 ---
 
-## License and credits
+## Licença e créditos
 
-PdfCraft is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
-Copyright (c) 2026 ArtCraft Team and the PdfCraft contributors. Required notices are in [NOTICE](NOTICE).
+O PdfCraft tem licença dupla [MIT](LICENSE-MIT) ou [Apache-2.0](LICENSE-APACHE), à sua escolha.
+Copyright (c) 2026 ArtCraft Team e colaboradores do PdfCraft. Os avisos obrigatórios estão em [NOTICE](NOTICE).
 
-Bundled fonts, icons, images and other assets keep their own open licenses; each one is listed
-with its author, source and license in [ATTRIBUTION.md](ATTRIBUTION.md). Release builds also embed
-the Japanese fonts of [craft-fonts](https://github.com/storytold/craft-fonts/blob/main/ATTRIBUTION.md)
+Fontes, ícones, imagens e outros recursos incluídos mantêm suas próprias licenças abertas; cada um está listado
+com autor, fonte e licença em [ATTRIBUTION.md](ATTRIBUTION.md). As builds de release também incorporam
+as fontes japonesas do [craft-fonts](https://github.com/storytold/craft-fonts/blob/main/ATTRIBUTION.md)
 (SIL Open Font License 1.1).
 
-The ArtCraft name, wordmark and logos in [`docs/brand/`](docs/brand/) are trademarks of the
-ArtCraft Team and are not covered by this license. They may be used only unmodified, and only as
-part of this repository and PdfCraft, under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
-Forks and modified versions must remove them.
+O nome, o logotipo e as marcas ArtCraft em [`docs/brand/`](docs/brand/) são marcas registradas da
+ArtCraft Team e não estão cobertos por esta licença. Só podem ser usados sem modificação, e apenas como
+parte deste repositório e do PdfCraft, conforme [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
+Forks e versões modificadas devem removê-los.
 
-<sub>Adobe, Photoshop, Illustrator, Premiere Pro, Lightroom, Acrobat, After Effects and InDesign are trademarks or registered trademarks of Adobe Inc. in the United States and/or other countries. PdfCraft is an independent, open-source project and is not affiliated with, sponsored by or endorsed by Adobe Inc.; these names are used only to describe the workflows it is compatible with.</sub>
+<sub>Adobe, Photoshop, Illustrator, Premiere Pro, Lightroom, Acrobat, After Effects e InDesign são marcas comerciais ou registradas da Adobe Inc. nos Estados Unidos e/ou em outros países. O PdfCraft é um projeto independente e de código aberto, sem afiliação, patrocínio ou endosso da Adobe Inc.; esses nomes são usados só para descrever os fluxos de trabalho com que ele é compatível.</sub>
 
 <p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
-  <sub>Made by the <a href="https://getartcraft.com/">ArtCraft</a> team and community.</sub>
+  <sub>Feito pela equipe e pela comunidade <a href="https://getartcraft.com/">ArtCraft</a>.</sub>
 </p>
 
-Tools and Inspector panels can be dragged into tab groups, split beside the PDF, or floated within the app window. Read and full-screen modes keep their existing focused document view. Drag a panel header to a target edge or another header. Its context menu offers Float panel, Move to group, and Close panel. Existing panel toggles reopen panels at their saved location; Reset Panel Layout restores the app layout. Floating panels remain inside the current app window.
+Os painéis Ferramentas e Inspetor podem ser arrastados para grupos de abas, divididos ao lado do PDF ou deixados flutuando dentro da janela do app. Os modos Leitura e tela cheia mantêm a visualização focada atual do documento. Arraste o cabeçalho de um painel até uma borda de destino ou outro cabeçalho. O menu de contexto oferece Flutuar painel, Mover para grupo e Fechar painel. Os botões de painel existentes reabrem os painéis no local salvo; Redefinir Layout dos Painéis restaura o layout do app. Painéis flutuantes ficam dentro da janela atual do app.
 
-Advanced `ui.dock` operations use the same validated transaction as pointer gestures:
-`moveFloating` updates `rect`, `resizeSplit` accepts a boolean child `path` and
-`size` (`{"Ratio":0.5}`, `{"FixedFirst":280}`, or `{"FixedSecond":280}`),
-`setStackOpen` takes `open`, and `resizeStack` takes a point `height` or null.
-A center `move` can include `before` (panel ID or null to append) for tab order.
-The equivalent `{"action": ...}` form accepts a serialized shared docking action;
-this is also the form emitted by the renderer. Protected-canvas and app-specific panel
-rules apply equally to both forms.
+As operações avançadas de `ui.dock` usam a mesma transação validada dos gestos de ponteiro:
+`moveFloating` atualiza `rect`, `resizeSplit` aceita um `path` booleano do filho e
+`size` (`{"Ratio":0.5}`, `{"FixedFirst":280}` ou `{"FixedSecond":280}`),
+`setStackOpen` recebe `open`, e `resizeStack` recebe uma `height` em pontos ou null.
+Um `move` para o centro pode incluir `before` (ID do painel, ou null para acrescentar no fim) para a ordem das abas.
+A forma equivalente `{"action": ...}` aceita uma ação de encaixe compartilhada serializada;
+é também a forma emitida pelo renderizador. As regras de canvas protegido e de painéis específicos do app
+valem igualmente para as duas formas.
