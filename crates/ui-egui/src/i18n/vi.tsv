@@ -2615,3 +2615,13 @@ key	Space	Space
 	Redact Image	Xóa nội dung nhạy cảm của hình ảnh
 	Create Link…	Tạo liên kết…
 	Recognize Text…	Nhận dạng văn bản…
+	Narrower than	Mảnh hơn
+	New width	Độ rộng mới
+	Zero-width lines always count as narrower.	Đường có độ rộng bằng 0 luôn được tính là mảnh hơn.
+	Also	Ngoài ra
+	Type 3 font glyphs	Glyph của phông chữ Type 3
+	Pattern strokes	Nét vẽ trong mẫu tô
+	Lines drawn inside Type 3 glyphs and tiling patterns; off by default.	Các đường vẽ bên trong glyph Type 3 và mẫu tô lát; mặc định tắt.
+	No hairlines found on those pages	Không tìm thấy đường siêu mảnh nào trên các trang đó
+	Fixed {n} hairlines on {p} pages	Đã sửa {n} đường siêu mảnh trên {p} trang
+	Fix hairlines…	Sửa các đường siêu mảnh…
